@@ -1,0 +1,82 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fafafa;
+    color: #333;
+}
+
+.header {
+    text-align: center;
+    padding: 20px;
+    background: #ee6c4d;
+    color: white;
+}
+
+.logo {
+    width: 80px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    background: #293241;
+}
+
+.menu a {
+    color: white;
+    padding: 14px 20px;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    background: #3d5a80;
+}
+
+.hero {
+    text-align: center;
+    padding: 50px;
+    background: #98c1d9;
+}
+
+.contenedor {
+    padding: 30px;
+}
+
+.productos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+}
+
+.formulario input,
+.formulario textarea {
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 10px;
+    background: #ee6c4d;
+    color: white;
+    border: none;
+}
+
+

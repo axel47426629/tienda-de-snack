@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SnackShop - Ventas de Snacks</title>
+    <link rel="stylesheet" href="snack.css">
+</head>
+<body>
+
+<header class="header">
+    <img src="ttt.png" alt="Logo SnackShop" class="logo">
+    <h1>SnackShop</h1>
+    <p>Los mejores snacks al mejor precio</p>
+</header>
+
+<nav class="menu">
+    <a href="#productos">Productos</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#contacto">Contacto</a>
+    <a href="#ubicacion">Ubicación</a>
+</nav>
+
+<section class="hero">
+    <h1>Snacks deliciosos para todos</h1>
+    <p>Golosinas, papas, galletitas y más</p>
+</section>
+
+<section class="contenedor" id="servicios">
+    <h2>Servicios</h2>
+    <p>SnackShop ofrece la venta de golosinas, snacks salados, chocolates, galletitas y bebidas. Realizamos ventas por mayor y menor y contamos con envíos dentro del área local.</p>
+</section>
+
+<div class="contenedor" id="productos">
+    <h2>Productos</h2>
+    <div class="productos">
+        <div class="card">
+            <img src="papa.webp" alt="Papas fritas">
+            <h3>Papas Fritas</h3>
+            <p>$1200</p>
+        </div>
+        <div class="card">
+            <img src="pepas.webp" alt="Galletitas">
+            <h3>Galletitas</h3>
+            <p>$800</p>
+        </div>
+        <div class="card">
+            <img src="choco.webp" alt="Chocolates">
+            <h3>Chocolates</h3>
+            <p>$1500</p>
+        </div>
+        <div class="card">
+            <img src="caramelos.webp" alt="Caramelos">
+            <h3>Caramelos</h3>
+            <p>$500</p>
+        </div>
+    </div>
+</div>
+
+<section class="contenedor" id="contacto">
+    <h2>Contacto</h2>
+    <form class="formulario">
+        <label>Nombre</label>
+        <input type="text" required>
+
+        <label>Email</label>
+        <input type="email" required>
+
+        <label>Mensaje</label>
+        <textarea required></textarea>
+
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+<section class="contenedor" id="ubicacion">
+    <h2>Ubicación</h2>
+    <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18..." 
+        width="100%" height="300" style="border:0;" allowfullscreen>
+    </iframe>
+</section>
+
+<footer>
+    <p>SnackShop - 2025</p>
+    <p>Contacto: snackshop@gmail.com</p>
+</footer>
+
+</body>
+</html>
